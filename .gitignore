@@ -1,0 +1,43 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Node / build output
+node_modules/
+dist/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Runtime data written by the API (hazard observations and evidence photos)
+backend/data/*
+!backend/data/.gitkeep
+
+# Machine-learning data and training runs (large; recreated by ml/ scripts)
+ml/data/
+ml/runs/
+runs/
+*.cache
+
+# Model files: only the trained AniRoute model and its ONNX/OpenVINO exports are in the repository.
+backend/models/*
+!backend/models/.gitkeep
+!backend/models/aniroute-hazards-v1.pt
+!backend/models/aniroute-hazards-v1.onnx
+!backend/models/aniroute-hazards-v1_openvino_model/
+
+# Local recordings and screenshots made by frontend/scripts
+frontend/artifacts/
+presentation/
+
+# Local run logs and the auto-downloaded COCO weights in the repo root
+ml/*.log
+/yolo11n.pt
+
+# Local server error logs
+ml/*.err
